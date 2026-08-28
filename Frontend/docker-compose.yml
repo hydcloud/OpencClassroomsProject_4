@@ -1,0 +1,6 @@
+services:
+  frontend:
+    build: .
+    image: olympic-frontend:1.0
+    ports: 
+      - "8081:80"

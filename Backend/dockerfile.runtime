@@ -1,0 +1,9 @@
+FROM eclipse-temurin:21-jre AS runtime
+
+WORKDIR /app
+
+COPY --from=workshop-organizer-builder:latest \
+    /app/build/libs/workshop-organizer-*.war \
+    workshop-organizer-backend.war
+
+CMD ["java", "-jar", "workshop-organizer-backend.war"]
