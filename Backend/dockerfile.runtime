@@ -2,7 +2,7 @@ FROM eclipse-temurin:21-jre AS runtime
 
 WORKDIR /app
 
-COPY --from=workshop-organizer-builder:latest \
+COPY --from=workshop-organizer-builder-backend:latest \
     /app/build/libs/workshop-organizer-*.war \
     workshop-organizer-backend.war
 
